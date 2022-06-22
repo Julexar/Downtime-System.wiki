@@ -1,0 +1,3 @@
+Welcome to the downtime-system wiki!
+
+This is a Script that aims to integrate all Downtime Activities in one Script and create an easy-to-use System that will hopefully make your life easier when giving your Players Downtime. This Script automatically offers many options for the Players. The GM can edit the amount of Downtime for all Players and will get a summary handout of the Downtime Activities when the Player has spent all their Downtime.
