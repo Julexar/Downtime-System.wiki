@@ -1,0 +1,1 @@
+`!down` - opens the Downtime Menu for Players and the GM. Players will have a different menu from the GM.
