@@ -1,5 +1,5 @@
 Here is a little Guide on how to use the Script.
-First of all, either select one of the sub-options of the command OR select the character as the one you#re speaking as before you issue the command.
+First of all, either select one of the sub-options of the command OR select the character as the one you#re speaking as before you issue the `!down` command.
 
 ![unnamed](https://user-images.githubusercontent.com/32539080/175303959-01034688-bac3-46cb-b8d4-495257a7e61c.png)
 
