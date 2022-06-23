@@ -9,7 +9,7 @@ Then there will be a menu in the chat for the one that has issued the Command. I
 
 The Player Menu:
 
-![playermenu](https://user-images.githubusercontent.com/32539080/175303598-0c18a1ce-18bf-4795-933f-928e6ddb32c1.png)
+![playermenu](https://user-images.githubusercontent.com/32539080/175309011-4810a21c-848e-422f-b144-befee9583de5.png)
 
 The GM Menu:
 
