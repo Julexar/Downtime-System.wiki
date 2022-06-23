@@ -1,6 +1,8 @@
 Here is a little Guide on how to use the Script.
 First of all, either select one of the sub-options of the command OR select the character as the one you#re speaking as before you issue the command.
+
 ![unnamed](https://user-images.githubusercontent.com/32539080/175303959-01034688-bac3-46cb-b8d4-495257a7e61c.png)
+
 This is not necessary for the GM.
 
 Then there will be a menu in the chat for the one that has issued the Command. If you have not set up any Downtime, then the Buttons will not work as a certain amount of time is needed for each Activity. The amount of time is displayed in the GM-Notes and in the Menu that the Players see.
