@@ -8,14 +8,17 @@ This is not necessary for the GM.
 Then there will be a menu in the chat for the one that has issued the Command. If you have not set up any Downtime, then the Buttons will not work as a certain amount of time is needed for each Activity. The amount of time is displayed in the GM-Notes and in the Menu that the Players see.
 
 The Player Menu:
+
 ![playermenu](https://user-images.githubusercontent.com/32539080/175303598-0c18a1ce-18bf-4795-933f-928e6ddb32c1.png)
 
 The GM Menu:
+
 ![gmmenu](https://user-images.githubusercontent.com/32539080/175303637-5018838a-b516-4c14-8ea8-430c83b9c0cf.png)
 
 The GM will be able to edit the downtime of all Characters. If the GM issues the command with one of the suboptions, he will be able to edit the downtime of that specific character.
 
 For the Players: If you click on "Brew Potion", there will be a prompt, which asks you to input the Rarity and the Amount you wish to craft.
+
 ![prompt1](https://user-images.githubusercontent.com/32539080/175304354-0e166aec-0365-45ab-8e62-2ab5fdfd4f31.png)
 
 Afterwards, there will be another menu in the chat, which will allow you to specify which Potion you would like to brew and how many. When you click "Brew Potion", it will add the desired Potion and remove the money as well as the Downtime.
