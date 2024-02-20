@@ -1,5 +1,5 @@
 Here is a little Guide on how to use the Script.
-First of all, either select one of the sub-options of the command OR select the character as the one you#re speaking as before you issue the `!down` command. This command now will also create a Handout either for all characters or for the selected Character. The Handout with the highest number is the one that is going to be used for everything.
+First of all, either select one of the sub-options of the command OR select the character as the one you're speaking as before you issue the `!down` command. This command now will also create a Handout either for all characters or for the selected Character. The Handout with the highest number is the one that is going to be used for everything.
 
 ![unnamed](https://user-images.githubusercontent.com/32539080/175303959-01034688-bac3-46cb-b8d4-495257a7e61c.png)
 
